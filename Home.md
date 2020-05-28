@@ -1,3 +1,2 @@
-# Cosmos Databank
+# NativeScript Sidekick
 
-Welcome to the nativescript-ng-cosmos wiki!
